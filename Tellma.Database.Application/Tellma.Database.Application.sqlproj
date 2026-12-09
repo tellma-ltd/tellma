@@ -1054,6 +1054,7 @@
     <Build Include="bll\Functions\bll.ft_Employees_Period_EventFromModel_OffPaysheet__Generate.sql" />
     <Build Include="dal\Stored Procedures\dal.Employees_PayGrade__Update.sql" />
     <Build Include="dbo\Functions\dbo.fn_ActiveDates__AccruedLeaveDays_SA_WM.sql" />
+    <Build Include="api\Stored Procedures\dal.CourseSections_Parent__Update.sql" />
   </ItemGroup>
   <ItemGroup>
     <None Include="dbo\User Defined Types\Readme.txt" />

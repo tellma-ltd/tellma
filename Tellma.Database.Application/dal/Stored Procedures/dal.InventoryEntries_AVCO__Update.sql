@@ -1,8 +1,8 @@
-﻿CREATE PROCEDURE [dal].[InventoryEntries_AVCO__Update]
--- [dal].[InventoryEntries_AVCO__Update] @ArchiveDate = N'2025.08.01', @MinState = 0;
-@ArchiveDate DATE,
-@MinState TINYINT = 4,
-@VerifyLineDefinitions BIT = 0
+﻿        CREATE PROCEDURE [dal].[InventoryEntries_AVCO__Update]
+    -- [dal].[InventoryEntries_AVCO__Update] @ArchiveDate = N'2025.08.01', @MinState = 0;
+    @ArchiveDate DATE,
+    @MinState TINYINT = 4,
+    @VerifyLineDefinitions BIT = 0
 AS
     DECLARE @Epsilon DECIMAL (19,4) = 0.0001;
 
